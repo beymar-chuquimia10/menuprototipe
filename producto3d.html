@@ -1,0 +1,109 @@
+<!-- producto3d.html -->
+
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Producto 3D - Pollos Ana</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/producto3d.css">
+
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="img/logo.jpg" class="logo">
+
+<nav>
+
+<a href="inicio.html">Inicio</a>
+
+<a href="menu.html">Menú</a>
+
+<a href="producto3d.html">3D</a>
+
+<a href="realidad-aumentada.html">RA</a>
+
+<a href="pedido.html">Pedido</a>
+
+<a href="contacto.html">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="producto">
+
+<div class="imagen">
+
+<model-viewer
+
+src="models/burger.glb"
+
+alt="hamburguesa"
+
+camera-controls
+
+auto-rotate
+
+shadow-intensity="1"
+
+style="width:500px; height:500px;">
+
+</model-viewer>
+
+</div>
+
+<div class="info">
+
+<h1>Pollo Broaster 3D</h1>
+
+<p>
+
+Observa tu plato favorito desde diferentes ángulos antes de realizar tu pedido.
+
+</p>
+
+<ul>
+
+<li>✓ Visualización en 3D</li>
+
+<li>✓ Rotación del modelo</li>
+
+<li>✓ Acercar y alejar</li>
+
+<li>✓ Vista detallada del plato</li>
+
+</ul>
+
+<a href="realidad-aumentada.html" class="btn">
+
+Ver en Realidad Aumentada
+
+</a>
+
+<a href="pedido.html" class="btn2">
+
+Realizar Pedido
+
+</a>
+
+</div>
+
+</section>
+
+</body>
+
+</html>

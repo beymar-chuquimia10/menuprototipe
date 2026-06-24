@@ -1,0 +1,87 @@
+.pedido{
+
+text-align:center;
+
+padding:50px;
+
+}
+
+.pedido h1{
+
+font-size:45px;
+
+color:#d62828;
+
+margin-bottom:20px;
+
+}
+
+.pedido p{
+
+font-size:20px;
+
+margin-bottom:40px;
+
+}
+
+.formulario{
+
+width:500px;
+
+margin:auto;
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.formulario input,
+
+.formulario select,
+
+.formulario textarea{
+
+padding:15px;
+
+font-size:17px;
+
+border:1px solid #ccc;
+
+border-radius:10px;
+
+}
+
+.formulario textarea{
+
+height:120px;
+
+resize:none;
+
+}
+
+.formulario button{
+
+padding:15px;
+
+background:#d62828;
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+.formulario button:hover{
+
+background:#b71c1c;
+
+}
